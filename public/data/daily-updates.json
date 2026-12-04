@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-04",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [],
+    "notes": "Published automatically by Hermes."
+  },
+  {
     "date": "2026-12-02",
     "status": "published",
     "caloriesTarget": null,
