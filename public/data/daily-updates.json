@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-07",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [
+      {
+        "type": "bike",
+        "title": "Garmin bike: 66.2 min, 8.24 km, HR 118/152, activity_id 25321931777",
+        "durationMin": 66,
+        "distance": 8.24,
+        "distanceUnit": "km",
+        "avgHr": 118,
+        "rpe": null,
+        "source": "Hermes",
+        "notes": "Garmin bike: 66.2 min, 8.24 km, HR 118/152, activity_id 25321931777"
+      }
+    ],
+    "notes": "Published automatically by Hermes."
+  },
+  {
     "date": "2026-12-06",
     "status": "published",
     "caloriesTarget": null,
