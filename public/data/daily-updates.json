@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-10",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [
+      {
+        "type": "run",
+        "title": "Garmin run: 43 min, 8.46 km, pace 5:04/km, HR 162/183, cadence 166 spm, activity",
+        "durationMin": 43,
+        "distance": 8.46,
+        "distanceUnit": "km",
+        "avgHr": 162,
+        "rpe": null,
+        "source": "Hermes",
+        "notes": "Garmin run: 43 min, 8.46 km, pace 5:04/km, HR 162/183, cadence 166 spm, activity_id 25352268569"
+      },
+      {
+        "type": "swim",
+        "title": "Garmin swim: 59.1 min, 1.7 km, HR 132/173, strokes 704, activity_id 25351341834",
+        "durationMin": 59,
+        "distance": 1.7,
+        "distanceUnit": "km",
+        "avgHr": 132,
+        "rpe": null,
+        "source": "Hermes",
+        "notes": "Garmin swim: 59.1 min, 1.7 km, HR 132/173, strokes 704, activity_id 25351341834"
+      }
+    ],
+    "notes": "Published automatically by Hermes."
+  },
+  {
     "date": "2026-12-09",
     "status": "published",
     "caloriesTarget": null,
