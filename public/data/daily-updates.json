@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-20",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [],
+    "notes": "Published automatically by Hermes."
+  },
+  {
+    "date": "2026-12-19",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [
+      {
+        "type": "run",
+        "title": "Garmin run: 80.4 min, 15.21 km, pace 5:17/km, HR 170/187, cadence 170 spm, activ",
+        "durationMin": 80,
+        "distance": 15.21,
+        "distanceUnit": "km",
+        "avgHr": 170,
+        "rpe": null,
+        "source": "Hermes",
+        "notes": "Garmin run: 80.4 min, 15.21 km, pace 5:17/km, HR 170/187, cadence 170 spm, activity_id 25441749940"
+      }
+    ],
+    "notes": "Published automatically by Hermes."
+  },
+  {
+    "date": "2026-12-18",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [],
+    "notes": "Published automatically by Hermes."
+  },
+  {
     "date": "2026-12-17",
     "status": "published",
     "caloriesTarget": null,
