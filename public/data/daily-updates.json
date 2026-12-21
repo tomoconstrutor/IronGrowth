@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-21",
+    "status": "published",
+    "caloriesTarget": null,
+    "bodyWeightKg": null,
+    "workouts": [
+      {
+        "type": "swim",
+        "title": "Garmin swim: 68.5 min, 2.05 km, HR 137/177, strokes 68, activity_id 25463927924",
+        "durationMin": 68,
+        "distance": 2.05,
+        "distanceUnit": "km",
+        "avgHr": 137,
+        "rpe": null,
+        "source": "Hermes",
+        "notes": "Garmin swim: 68.5 min, 2.05 km, HR 137/177, strokes 68, activity_id 25463927924"
+      }
+    ],
+    "notes": "Published automatically by Hermes."
+  },
+  {
     "date": "2026-12-20",
     "status": "published",
     "caloriesTarget": null,
